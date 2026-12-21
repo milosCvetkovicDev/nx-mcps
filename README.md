@@ -1,4 +1,4 @@
-# nx-mcps
+# nx-mcps: Nx workspace for TypeScript MCP (Model Context Protocol) servers, with an OpenAPI-to-MCP example and a Cloudflare Workers adapter
 
 Nx workspace for building TypeScript MCP (Model Context Protocol) servers — a generator, one worked example, and a Cloudflare Workers deploy path.
 
@@ -40,6 +40,10 @@ npx @modelcontextprotocol/inspector node dist/apps/petstore-api/src/main.js
 npx nx g ./tools/generators/mcp-app:mcp-app my-server
 ```
 
+## Related
+
+[node-microservices](https://github.com/milosCvetkovicDev/node-microservices), an Nx monorepo with NestJS and React services. More projects at [miloscvetkovic.dev](https://miloscvetkovic.dev) and [github.com/milosCvetkovicDev](https://github.com/milosCvetkovicDev).
+
 ## License
 
-MIT
+[MIT](LICENSE)
